@@ -4,7 +4,7 @@
 
 Software Development Engineer, R&D at Ninestars, Bangalore. Python at work, Go on the side: queues, Postgres, and what happens when a worker dies halfway through a job.
 
-[Website](https://heyaryan.xyz/?utm_source=github&utm_medium=profile_readme&utm_content=header) · [Resume](https://drive.google.com/file/d/1x5JK6bJyfGeRZKN_i39LPHtioS43m_os/view) · [LinkedIn](https://linkedin.com/in/aryananand18) · [Contact](https://heyaryan.xyz/contact?utm_source=github&utm_medium=profile_readme&utm_content=header) · [Email](mailto:aryananand.syn@gmail.com)
+[Website](https://heyaryan.xyz/?utm_source=github&utm_medium=profile_readme&utm_content=header) · [Resume](https://www.heyaryan.xyz/resume?utm_source=github&utm_medium=profile_readme&utm_content=header) · [LinkedIn](https://linkedin.com/in/aryananand18) · [Contact](https://heyaryan.xyz/contact?utm_source=github&utm_medium=profile_readme&utm_content=header) · [Email](mailto:aryananand.syn@gmail.com)
 
 ## Projects you can poke at
 
